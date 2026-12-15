@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Nabeul — Céramique utilitaire de Nabeul</title>
+    <meta
+      name="description"
+      content="Assiettes, bols, vases et luminaires en grès, tournés et émaillés à Nabeul. Petites séries, livraison 48 h en Tunisie."
+    />
+    <meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://maison-nabeul.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Maison Nabeul" />
+    <meta property="og:locale" content="fr_TN" />
+    <meta property="og:locale:alternate" content="ar_TN" />
+    <meta property="og:title" content="Maison Nabeul — Céramique utilitaire de Nabeul" />
+    <meta
+      property="og:description"
+      content="Assiettes, bols, vases et luminaires en grès, tournés et émaillés à Nabeul. Petites séries, livraison 48 h."
+    />
+    <meta property="og:url" content="https://maison-nabeul.vercel.app/" />
+    <meta property="og:image" content="https://maison-nabeul.vercel.app/images/hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Maison Nabeul",
+        "description": "Céramique utilitaire tournée et émaillée à Nabeul, en petites séries.",
+        "url": "https://maison-nabeul.vercel.app/",
+        "telephone": "+21600000000",
+        "email": "bonjour@maison-nabeul.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4, rue Sidi Ali Azzouz",
+          "addressLocality": "Nabeul",
+          "addressCountry": "TN"
+        },
+        "priceRange": "24-480 TND"
+      }
+    </script>
+  </head>
+  <body>
+    <script>
+      // Set theme and motion before paint, so there is no flash.
+      ;(function () {
+        try {
+          var theme = window.localStorage.getItem('maison-nabeul.theme')
+          var dark =
+            theme === 'dark' ||
+            (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.classList.toggle('dark', dark)
+
+          var saved = window.localStorage.getItem('maison-nabeul.motion')
+          var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+          var on = saved === 'on' || saved === 'off' ? saved === 'on' : !reduce
+          document.documentElement.dataset.motion = on ? 'on' : 'off'
+        } catch (error) {
+          document.documentElement.dataset.motion = 'on'
+        }
+      })()
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

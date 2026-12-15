@@ -1,5 +1,5 @@
 import { Router } from 'express'
-import { isDbConfigured } from '../lib/db'
+import { isDbConfigured } from '../lib/db.js'
 
 export const healthRouter = Router()
 

@@ -1,6 +1,6 @@
 import { Router } from 'express'
-import { categories } from '../../shared/catalogue'
-import { getStats, isEphemeral } from '../lib/catalogue'
+import { categories } from '../../shared/catalogue.js'
+import { getStats, isEphemeral } from '../lib/catalogue.js'
 
 export const categoriesRouter = Router()
 

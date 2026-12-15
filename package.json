@@ -2,7 +2,8 @@
   "name": "maison-nabeul",
   "private": true,
   "version": "1.0.0",
-  "description": "Maison Nabeul — fictional Tunisian ceramics catalogue. Portfolio project by Med Aziz Masri.",
+  "description": "Maison Nabeul — fictional Tunisian ceramics catalogue. Portfolio project by Mohamed Aziz Masri.",
+  "author": "Mohamed Aziz Masri",
   "type": "module",
   "engines": {
     "node": ">=20"
@@ -31,12 +32,12 @@
     "framer-motion": "^12.4.0",
     "helmet": "^8.0.0",
     "lucide-react": "^1.91.0",
-    "mongoose": "^8.9.5",
+    "mongoose": "^9.13.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.1.5",
     "tailwind-merge": "^3.7.3",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.19.0",

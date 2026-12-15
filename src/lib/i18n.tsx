@@ -173,7 +173,7 @@ const fr = {
     address: '4, rue Sidi Ali Azzouz, 8000 Nabeul',
     hours: 'Mardi – samedi, 9 h – 18 h',
     rights: 'Site de démonstration. Maison Nabeul est une marque fictive.',
-    credit: 'Réalisé par Med Aziz Masri',
+    credit: 'Site conçu et développé par Mohamed\u00a0Aziz\u00a0Masri',
   },
   ui: {
     loading: 'Chargement…',
@@ -353,7 +353,7 @@ const ar: Dictionary = {
     address: '4، نهج سيدي علي عزوز، 8000 نابل',
     hours: 'الثلاثاء – السبت، 9 – 18',
     rights: 'موقع للعرض. ميزون نابل علامة خيالية.',
-    credit: 'إنجاز Med Aziz Masri',
+    credit: 'تصميم وتطوير الموقع: Mohamed\u00a0Aziz\u00a0Masri',
   },
   ui: {
     loading: 'جار التحميل…',

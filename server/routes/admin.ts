@@ -1,16 +1,16 @@
 import { Router, type NextFunction, type Request, type Response } from 'express'
 import rateLimit from 'express-rate-limit'
 import { z } from 'zod'
-import { productInputSchema } from '../../shared/catalogue'
-import { checkPassword, createToken, verifyToken } from '../lib/auth'
+import { productInputSchema } from '../../shared/catalogue.js'
+import { checkPassword, createToken, verifyToken } from '../lib/auth.js'
 import {
   createProduct,
   deleteProduct,
   isEphemeral,
   listProducts,
   updateProduct,
-} from '../lib/catalogue'
-import { isDemoAdmin } from '../lib/env'
+} from '../lib/catalogue.js'
+import { isDemoAdmin } from '../lib/env.js'
 
 export const adminRouter = Router()
 

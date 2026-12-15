@@ -106,9 +106,12 @@ export function Footer() {
           © {new Date().getFullYear()} Maison Nabeul · {dict.footer.rights}
         </p>
         <p>
-          {dict.footer.credit} · {lang === 'ar' ? 'تونس' : 'Tunisie'}
+          {lang === 'ar' ? 'تونس' : 'Tunisie'}
         </p>
       </div>
+      <p className="shell border-t border-white/10 py-5 text-center text-sm font-medium text-white/90">
+        © {new Date().getFullYear()} · {dict.footer.credit}
+      </p>
     </footer>
   )
 }

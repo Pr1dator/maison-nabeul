@@ -4,8 +4,8 @@ import {
   type CategorySlug,
   type ProductQuery,
   type SortKey,
-} from '../../shared/catalogue'
-import { getProductBySlug, getRelated, listProducts } from '../lib/catalogue'
+} from '../../shared/catalogue.js'
+import { getProductBySlug, getRelated, listProducts } from '../lib/catalogue.js'
 
 const SORTS: SortKey[] = ['recent', 'price-asc', 'price-desc', 'name']
 

@@ -1,7 +1,7 @@
 import mongoose from 'mongoose'
-import { ProductModel } from '../api/models/Product'
-import { env } from '../api/lib/env'
-import { seedProducts } from '../shared/catalogue'
+import { ProductModel } from '../server/models/Product.js'
+import { env } from '../server/lib/env.js'
+import { seedProducts } from '../shared/catalogue.js'
 
 const uri = env.MONGODB_URI
 

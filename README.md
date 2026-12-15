@@ -2,12 +2,12 @@
 
 A catalogue of handmade Tunisian stoneware: 24 pieces in four families, with search, filters, sort, pagination, a product page, a WhatsApp order button and a small admin area to manage the pieces.
 
-Demo portfolio project by **Med Aziz Masri**. Maison Nabeul is a fictional atelier; the address, the phone number, the e-mail and the prices are made up.
+Demo portfolio project by **Mohamed Aziz Masri**. Maison Nabeul is a fictional atelier; the address, the phone number, the e-mail and the prices are made up.
 
 ## Stack
 
 - **Front**: React 19, Vite 6, TypeScript strict, Tailwind CSS 4, Framer Motion, React Router 7, Radix Dialog, lucide-react, Zod
-- **API**: Express 4 as a Vercel serverless function (`api/[...path].ts`), Mongoose 8, helmet, CORS, express-rate-limit, HMAC-signed admin token
+- **API**: Express 4 as a Vercel serverless function (`api/index.ts`), Mongoose 9, helmet, CORS, express-rate-limit, HMAC-signed admin token
 - **Data**: MongoDB Atlas, or a built-in copy of the seed catalogue in memory when `MONGODB_URI` is empty
 - **Style**: Instrument Serif, Inter Tight, Tajawal · light and dark themes · French and Arabic with real RTL
 
@@ -102,7 +102,7 @@ Every data page has loading, empty and error states. The WhatsApp number and e-m
 
 1. Push this folder to its own repository and import it in Vercel (framework preset: Vite).
 2. Add the environment variables: `MONGODB_URI`, `ADMIN_PASSWORD`, `AUTH_SECRET`, `CORS_ORIGINS` (your production URL).
-3. `vercel.json` builds with `npm run build`, serves `dist/`, sends every non-`/api` path to `index.html`, and gives `api/[...path].ts` 10 seconds.
+3. `vercel.json` builds with `npm run build`, serves `dist/`, sends every non-`/api` path to `index.html`, and gives `api/index.ts` 10 seconds.
 
 Without `MONGODB_URI` the deployed demo runs in memory mode: fine for a portfolio, and stated on the page.
 
@@ -131,3 +131,7 @@ scripts/        optimize-images.mjs, screenshots.mjs
 - The photos were generated for this demo and show the atelier and its pieces. Replace them with the same file names to use real photos.
 - Product data, brand and contact details are fictional. Replace them before any real use.
 - Icons: [lucide](https://lucide.dev). Map tiles: © OpenStreetMap contributors.
+
+## Copyright
+
+© 2026 Mohamed Aziz Masri. All rights reserved.

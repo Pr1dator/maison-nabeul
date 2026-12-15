@@ -1,5 +1,5 @@
-import { createApp } from '../api/app'
-import { env } from '../api/lib/env'
+import { createApp } from './app.js'
+import { env } from './lib/env.js'
 
 const port = Number.parseInt(env.PORT, 10) || 3002
 

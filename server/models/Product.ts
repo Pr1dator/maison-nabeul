@@ -1,5 +1,5 @@
 import mongoose from 'mongoose'
-import { CATEGORY_SLUGS } from '../../shared/catalogue'
+import { CATEGORY_SLUGS } from '../../shared/catalogue.js'
 
 const localized = { fr: { type: String, required: true }, ar: { type: String, required: true } }
 

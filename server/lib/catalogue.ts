@@ -8,9 +8,9 @@ import {
   type ProductListResult,
   type ProductQuery,
   type SortKey,
-} from '../../shared/catalogue'
-import { connectDB, isDbConfigured } from './db'
-import { ProductModel } from '../models/Product'
+} from '../../shared/catalogue.js'
+import { connectDB, isDbConfigured } from './db.js'
+import { ProductModel } from '../models/Product.js'
 
 /**
  * One place that reads and writes the catalogue. With MONGODB_URI the data
@@ -209,7 +209,7 @@ export async function updateProduct(id: string, input: ProductInput): Promise<Pr
   const doc = (await ProductModel.findByIdAndUpdate(
     id,
     { ...input, slug },
-    { new: true },
+    { returnDocument: 'after' },
   ).lean()) as unknown as Doc | null
   return doc ? toProduct(doc) : null
 }

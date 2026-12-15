@@ -1,11 +1,12 @@
 import express, { type NextFunction, type Request, type Response } from 'express'
 import cors from 'cors'
 import helmet from 'helmet'
-import { allowedOrigins } from './lib/env'
-import { adminRouter } from './routes/admin'
-import { categoriesRouter } from './routes/categories'
-import { healthRouter } from './routes/health'
-import { productsRouter } from './routes/products'
+import { allowedOrigins } from './lib/env.js'
+import { ensureDb } from './lib/catalogue.js'
+import { adminRouter } from './routes/admin.js'
+import { categoriesRouter } from './routes/categories.js'
+import { healthRouter } from './routes/health.js'
+import { productsRouter } from './routes/products.js'
 
 export function createApp() {
   const app = express()
@@ -32,6 +33,14 @@ export function createApp() {
   app.use(express.urlencoded({ extended: false, limit: '32kb' }))
 
   app.use('/api/health', healthRouter)
+  app.use(async (_req, _res, next) => {
+    try {
+      await ensureDb()
+      next()
+    } catch (error) {
+      next(error)
+    }
+  })
   app.use('/api/products', productsRouter)
   app.use('/api/categories', categoriesRouter)
   app.use('/api/admin', adminRouter)

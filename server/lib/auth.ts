@@ -1,14 +1,13 @@
-import { createHmac, timingSafeEqual } from 'node:crypto'
-import { adminPassword, env } from './env'
+import { createHmac, randomBytes, timingSafeEqual } from 'node:crypto'
+import { adminPassword, env } from './env.js'
 
 const TOKEN_TTL_MS = 8 * 60 * 60 * 1000
 
-function secret(): string {
-  return env.AUTH_SECRET ?? `${adminPassword}::maison-nabeul`
-}
+// Without AUTH_SECRET the key is random: sessions end when the server restarts, but nobody can forge one.
+const secret = env.AUTH_SECRET ?? randomBytes(32).toString('hex')
 
 function sign(payload: string): string {
-  return createHmac('sha256', secret()).update(payload).digest('base64url')
+  return createHmac('sha256', secret).update(payload).digest('base64url')
 }
 
 export function checkPassword(candidate: string): boolean {

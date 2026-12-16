@@ -4,6 +4,8 @@ A catalogue of handmade Tunisian stoneware: 24 pieces in four families, with sea
 
 Demo portfolio project by **Mohamed Aziz Masri**. Maison Nabeul is a fictional atelier; the address, the phone number, the e-mail and the prices are made up.
 
+**Live demo:** https://maison-nabeul.vercel.app
+
 ## Stack
 
 - **Front**: React 19, Vite 6, TypeScript strict, Tailwind CSS 4, Framer Motion, React Router 7, Radix Dialog, lucide-react, Zod
